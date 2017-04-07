@@ -1,4 +1,4 @@
-Emulated IoT platform for testing purposes. Here you can find more detailed instruction about the status and usage of ELIOT.
+Emulated IoT platform for testing purposes. Here you can find information about the status of the project and more detailed instructions about the usage of ELIOT.
 
 ## Table of Contents
 
