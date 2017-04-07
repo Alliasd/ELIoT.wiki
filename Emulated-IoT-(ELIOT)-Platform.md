@@ -1,5 +1,3 @@
-# Emulated IoT (ELIOT) Platform
-
 Emulated IoT platform for testing purposes. Here you can find more detailed instruction about the status and usage of ELIOT.
 
 ## Table of Contents
