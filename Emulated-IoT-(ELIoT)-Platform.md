@@ -1,4 +1,4 @@
-Emulated IoT platform for testing purposes. Here you can find information about the status of the project and more detailed instructions about the usage of ELIOT.
+Emulated IoT platform for testing purposes. Here you can find information about the status of the project and more detailed instructions about the usage of ELIoT.
 
 ## Table of Contents
 
@@ -11,7 +11,7 @@ Emulated IoT platform for testing purposes. Here you can find information about 
 <a name="Status"></a>
 ## Status
 
-The Emulated IoT (ELIOT) platform implements CoAP and LWM2M interfaces for device management of emulated IoT devices. Currently the module is still missing DTLS security and ObjLnk data format support. It is based on libraries, [coap-node](https://github.com/PeterEB/coap-node) and [Leshan](https://github.com/eclipse/leshan).
+The Emulated IoT (ELIoT) platform implements CoAP and LWM2M interfaces for device management of emulated IoT devices. Currently the module is still missing DTLS security and ObjLnk data format support. It is based on libraries, [coap-node](https://github.com/PeterEB/coap-node) and [Leshan](https://github.com/eclipse/leshan).
 
 **Leshan**
 
@@ -101,9 +101,9 @@ The output tells you the address of the Leshan Web UI. However, depending on the
 <a name="Client"></a>
 ## Set up the LWM2M Clients (devices)
 
-By default ELIOT uses a public image called alliasd/eliot. If you want to build and run new devices on this platform, you need to build a new image. Use Docker-Compose to scale the amount of devices. It uses "docker-compose.yml" file to configure the clients with the correct javascript files and IP addresses. You can modify the file, if you want to add new devices (services).
+By default ELIoT uses a public image called alliasd/eliot. If you want to build and run new devices on this platform, you need to build a new image. Use Docker-Compose to scale the amount of devices. It uses "docker-compose.yml" file to configure the clients with the correct javascript files and IP addresses. You can modify the file, if you want to add new devices (services).
 
-**Pull the ELIOT image or build your own**:
+**Pull the ELIoT image or build your own**:
 
 `docker pull alliasd/eliot`
 
