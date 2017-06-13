@@ -24,21 +24,14 @@ LWM2M Clients are implemented using coap-node library. APIs and more information
 The library is slightly modified to support java-based Leshan demo server and docker containers. Also new functionalities are added. This fork of the library can be found from:
 https://github.com/Alliasd/coap-node
 
-The edits to the original are the following:
+The new functionalities are the following:
 
-1. Function *CoapNode.prototype._updateNetInfo()* is used to find network information of the client, such as IP address, MAC address and port number. However, inside a Docker container the network module can't find any active networks and the registration fails. Thus, a new function called *network.get_interfaces_list(callback)* is added to find the **network information inside a container**.
-
-2. To support **Create** operation, function *CoapNode.prototype.createInst(oid, iid, value, callback)* is implemented. It creates a new object instance with defined resources. Also a corresponding request handler *serverCreateHandler(cn, req, rsp)* is implemented.
-
-3. To support **Delete** operation, a request handler *serverDeleteHandler(cn, req, rsp)* is implemented. It deletes the requested object instance.
-
-4. **Multicast** functionality is added. Hence, a function *CoapNode.prototype.multicast(path, method, value, callback)* is created. Also a function *startMultiListener(cn, callback)* is created to make the clients to listen the multicast address. One condition is also added to *CoapNode.prototype.request(reqObj, ownAgent, callback)* function.
-
-5. Function *CoapNode.prototype._enableReport(oid, iid, rid, rsp, callback)* is modified to support **observation** with Leshan.
-
-6. **Bootstrapping** interface is implemented by adding a function *CoapNode.prototype.bootstrap(ip, port, callback)*. When bootstrap mode is used, client (device) sends a bootstrap request to the LWM2M Bootstrap Server and after the procedure is finnished, it registers to the LWM2M Server. A corresponding *serverBsHandler(cn, req, rsp)* is implemented to handle coming requests from the LWM2M BS Server.
-
-7. **TLV encoding/decoding** support is added with functions *cutils.encodeTLV(basePath, value)*, *cutils.encodeTLVValue(basePath, value)* and *cutils.decodeTLV(basePath, value)*.
+* Docker networking
+* LWM2M Bootstrapping 
+* LWM2M Create
+* LWM2M Delete
+* TLV encoding/decoding
+* CoAP multicast
 
 &nbsp;
 
