@@ -33,6 +33,8 @@ The new functionalities are the following:
 * TLV encoding/decoding
 * CoAP multicast
 
+**Note:** Most of these are now integrated to the original library
+
 &nbsp;
 
 <a name="Docker"></a>
